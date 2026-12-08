@@ -1,0 +1,54 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-08T13:48:27Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "relation/12989616",
+      "properties": {
+        "@id": "relation/12989616",
+        "admin_level": "8",
+        "boundary": "administrative",
+        "name": "Saint-Louis",
+        "name:ar": "سانت لويس",
+        "name:en": "Saint-Louis",
+        "name:he": "סן-לואי",
+        "name:ko": "생루이",
+        "name:ru": "Сен-Луи",
+        "name:uk": "Сен-Луї",
+        "name:wo": "Ndar",
+        "type": "boundary",
+        "@geometry": "bounds"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -16.5159978,
+              15.9577436
+            ],
+            [
+              -16.3964017,
+              15.9577436
+            ],
+            [
+              -16.3964017,
+              16.084759
+            ],
+            [
+              -16.5159978,
+              16.084759
+            ],
+            [
+              -16.5159978,
+              15.9577436
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

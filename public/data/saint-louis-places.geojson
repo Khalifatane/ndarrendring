@@ -1,0 +1,3005 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-08T14:02:50Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "relation/4847515",
+      "properties": {
+        "@id": "relation/4847515",
+        "addr:city": "Saint-Louis",
+        "building": "yes",
+        "building:condition": "good",
+        "building:levels": "3",
+        "building:material": "brick",
+        "name": "La Palmeraie",
+        "roof:shape": "flat",
+        "tourism": "hotel",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5067556,
+          16.0192197
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "relation/5964709",
+      "properties": {
+        "@id": "relation/5964709",
+        "contact:facebook": "https://www.facebook.com/profile.php?id=100063749465228",
+        "contact:phone": "+221 33 9613118",
+        "landuse": "commercial",
+        "name": "Hôtel Dior",
+        "tourism": "hotel",
+        "type": "multipolygon",
+        "website": "https://www.hotel-dior-senegal.com/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5103042,
+          15.9976173
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "relation/5994074",
+      "properties": {
+        "@id": "relation/5994074",
+        "contact:website": "http://www.bouelmogdad.com/",
+        "name": "Bou El Mogdad بو المقداد",
+        "name:ar": "بو المقداد",
+        "name:fr": "Bou El Mogdad",
+        "operator": "La Compagnie du Fleuve",
+        "route": "ferry",
+        "tourism": "attraction",
+        "type": "route",
+        "wikidata": "Q2911886",
+        "wikipedia": "fr:Bou El Mogdad (bateau)",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.7272785,
+          16.3599384
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/25779032",
+      "properties": {
+        "@id": "way/25779032",
+        "access": "yes",
+        "bicycle": "yes",
+        "bridge": "yes",
+        "cycleway": "no",
+        "foot": "yes",
+        "highway": "tertiary",
+        "historic": "yes",
+        "horse": "yes",
+        "image": "https://photos.app.goo.gl/PchvXFDFnj141DCy7",
+        "lanes": "2",
+        "layer": "1",
+        "motor_vehicle": "yes",
+        "name": "Pont Faidherbe",
+        "oneway": "no",
+        "surface": "concrete",
+        "tourism": "attraction",
+        "wikidata": "Q2920610",
+        "wikipedia": "fr:Pont Faidherbe",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5011355,
+          16.0257716
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/195134948",
+      "properties": {
+        "@id": "way/195134948",
+        "amenity": "office;habitation;internet_cafe",
+        "building": "yes",
+        "building:condition": "good",
+        "building:levels": "1",
+        "building:material": "brick",
+        "roof:shape": "flat",
+        "source": "Field survey",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5044064,
+          16.0286687
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/195134959",
+      "properties": {
+        "@id": "way/195134959",
+        "amenity": "restaurant;habitation",
+        "building": "yes",
+        "building:condition": "good",
+        "building:levels": "1",
+        "building:material": "brick",
+        "name": "tapisserie",
+        "roof:shape": "flat",
+        "source": "Field survey",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5045432,
+          16.0286833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/195137999",
+      "properties": {
+        "@id": "way/195137999",
+        "amenity": "restaurant",
+        "building": "yes",
+        "building:condition": "average",
+        "building:levels": "1",
+        "building:material": "brick",
+        "name": "aux delices du fleuve",
+        "roof:shape": "flat",
+        "source": "field survey",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5037502,
+          16.0268261
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/195138001",
+      "properties": {
+        "@id": "way/195138001",
+        "bar": "yes",
+        "building": "yes",
+        "building:levels": "3",
+        "building:material": "brick",
+        "name": "Hotel de la Poste Relais de l'Afroposte",
+        "restaurant": "yes",
+        "roof:shape": "flat",
+        "source": "Field survey",
+        "tourism": "hotel",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.503771,
+          16.0263776
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/195138457",
+      "properties": {
+        "@id": "way/195138457",
+        "amenity": "fast_food;restaurant;café;internet_cafe",
+        "building": "residential",
+        "building:condition": "good",
+        "building:levels": "1",
+        "building:material": "brick",
+        "name": "La maison Rose",
+        "roof:shape": "flat",
+        "source": "Field survey",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5038849,
+          16.0279628
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/195155238",
+      "properties": {
+        "@id": "way/195155238",
+        "amenity": "restaurant;habitation",
+        "building": "yes",
+        "building:condition": "good",
+        "building:levels": "1",
+        "building:material": "brick",
+        "name": "patissérie",
+        "roof:shape": "flat",
+        "source": "Field survey",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5047494,
+          16.0266703
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/195543011",
+      "properties": {
+        "@id": "way/195543011",
+        "amenity": "restaurant",
+        "building": "yes",
+        "building:condition": "poor",
+        "building:levels": "0",
+        "name": "hôtel de la tour",
+        "roof:shape": "hipped",
+        "source": "Field survey",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5039889,
+          16.0272821
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/202172090",
+      "properties": {
+        "@id": "way/202172090",
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "Restaurant universitaire numero 2",
+        "source": "bing",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4215469,
+          16.0677723
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/202444023",
+      "properties": {
+        "@id": "way/202444023",
+        "amenity": "restaurant",
+        "building": "yes",
+        "building:condition": "good",
+        "building:levels": "1",
+        "building:material": "brick",
+        "name": "Restaurant 1 salle 1",
+        "roof:shape": "flat",
+        "source": "bing",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4258656,
+          16.0654362
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/202444024",
+      "properties": {
+        "@id": "way/202444024",
+        "amenity": "restaurant",
+        "building": "yes",
+        "building:condition": "good",
+        "building:levels": "1",
+        "building:material": "brick",
+        "name": "Restaurant 1 salle 2",
+        "roof:shape": "flat",
+        "source": "bing",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.425987,
+          16.0656151
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/202444025",
+      "properties": {
+        "@id": "way/202444025",
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "Restaurant 1 salle 3",
+        "source": "bing",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4260987,
+          16.0657938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/202444026",
+      "properties": {
+        "@id": "way/202444026",
+        "amenity": "restaurant",
+        "building": "yes",
+        "building:condition": "good",
+        "building:levels": "1",
+        "building:material": "brick",
+        "name": "Restaurant 1 salle 4",
+        "roof:shape": "flat",
+        "source": "bing",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4262377,
+          16.0659793
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/203310346",
+      "properties": {
+        "@id": "way/203310346",
+        "amenity": "restaurant",
+        "building": "yes",
+        "building:condition": "good",
+        "building:material": "brick",
+        "roof:shape": "flat",
+        "source": "bing",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.425754,
+          16.0657114
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/203537561",
+      "properties": {
+        "@id": "way/203537561",
+        "amenity": "restaurant",
+        "building": "yes",
+        "building:condition": "good",
+        "building:levels": "0",
+        "building:material": "brick",
+        "roof:shape": "gabled",
+        "source": "Field survey",
+        "tourism": "hotel",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5036325,
+          16.0263355
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/203537755",
+      "properties": {
+        "@id": "way/203537755",
+        "amenity": "restaurant",
+        "building": "yes",
+        "building:condition": "good",
+        "building:levels": "1",
+        "building:material": "brick",
+        "description": "restaurant;café;bar",
+        "name": "Hôtel du Palais",
+        "roof:shape": "flat",
+        "source": "Field survey",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5047095,
+          16.0270274
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/203537761",
+      "properties": {
+        "@id": "way/203537761",
+        "amenity": "restaurant",
+        "building": "yes",
+        "building:condition": "good",
+        "building:levels": "1",
+        "building:material": "brick",
+        "name": "Hotel de la Poste Relais de l'Afroposte",
+        "roof:shape": "gabled",
+        "source": "Field survey",
+        "tourism": "hotel",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5036259,
+          16.0264394
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/203567826",
+      "properties": {
+        "@id": "way/203567826",
+        "amenity": "cafe",
+        "building": "yes",
+        "building:condition": "good",
+        "building:levels": "1",
+        "building:material": "brick",
+        "roof:shape": "gabled",
+        "source": "Field survey",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5054559,
+          16.0346903
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/203569416",
+      "properties": {
+        "@id": "way/203569416",
+        "building": "yes",
+        "building:condition": "average",
+        "building:levels": "1",
+        "building:material": "brick",
+        "roof:shape": "flat",
+        "source": "Field survey",
+        "tourism": "hostel",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5039792,
+          16.0322887
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/203826748",
+      "properties": {
+        "@id": "way/203826748",
+        "amenity": "restaurant",
+        "building": "yes",
+        "building:condition": "good",
+        "building:material": "brick",
+        "cuisine": "asian;vietnamese",
+        "name": "La Saigonnaise",
+        "opening_hours": "Mo-Su 09:00-22:00",
+        "outdoor_seating": "yes",
+        "phone": "00221 33 961 64 81",
+        "roof:shape": "flat",
+        "source": "Field survey",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.503554,
+          16.0384823
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/209231170",
+      "properties": {
+        "@id": "way/209231170",
+        "amenity": "restaurant",
+        "building": "residential",
+        "building:condition": "good",
+        "building:levels": "1",
+        "building:material": "brick",
+        "name": "La Kora Chez Peggy",
+        "roof:shape": "flat",
+        "source": "Field survey",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5037046,
+          16.02982
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/209442007",
+      "properties": {
+        "@id": "way/209442007",
+        "amenity": "restaurant",
+        "building": "yes",
+        "building:condition": "average",
+        "building:levels": "0",
+        "building:material": "brick",
+        "roof:shape": "flat",
+        "source": "Field survey",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5081182,
+          16.0437365
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/214864403",
+      "properties": {
+        "@id": "way/214864403",
+        "amenity": "restaurant;cafe",
+        "building": "yes",
+        "building:condition": "average",
+        "building:levels": "0",
+        "building:material": "stone",
+        "source": "bing",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4861324,
+          15.998863
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/215071162",
+      "properties": {
+        "@id": "way/215071162",
+        "amenity": "restaurant",
+        "barrier": "wall",
+        "building": "house",
+        "building:condition": "good",
+        "building:levels": "1",
+        "building:material": "concrete",
+        "cuisine": "regional food",
+        "name": "La Source",
+        "roof:shape": "flat",
+        "source": "survey",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4884389,
+          16.027111
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/215630713",
+      "properties": {
+        "@id": "way/215630713",
+        "landuse": "commercial",
+        "name": "Daaru Salam",
+        "tourism": "hotel",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4993567,
+          16.0196716
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/217486329",
+      "properties": {
+        "@id": "way/217486329",
+        "landuse": "commercial",
+        "name": "Résidence Hôtel Diamarek",
+        "tourism": "hotel",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5122491,
+          15.9839603
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/325695274",
+      "properties": {
+        "@id": "way/325695274",
+        "building": "yes",
+        "building:condition": "good",
+        "building:levels": "2",
+        "building:material": "brick",
+        "building:use": "school",
+        "museum": "history",
+        "name": "IFAN",
+        "roof:shape": "flat",
+        "source": "Field survey",
+        "tourism": "museum",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5056829,
+          16.0189092
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/357620040",
+      "properties": {
+        "@id": "way/357620040",
+        "barrier": "fence",
+        "landuse": "commercial",
+        "tourism": "hotel",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5119065,
+          15.9866385
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/357629132",
+      "properties": {
+        "@id": "way/357629132",
+        "area": "yes",
+        "landuse": "commercial",
+        "name": "Hôtel Phoenix",
+        "tourism": "hotel",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5128373,
+          15.9782441
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/357632299",
+      "properties": {
+        "@id": "way/357632299",
+        "landuse": "commercial",
+        "tourism": "hotel",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5126315,
+          15.9818984
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/362308848",
+      "properties": {
+        "@id": "way/362308848",
+        "amenity": "restaurant",
+        "building": "yes",
+        "building:condition": "good",
+        "building:levels": "0",
+        "building:material": "brick",
+        "name": "Bar resto hotel sindone",
+        "roof:shape": "flat",
+        "source": "Field survey",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5042334,
+          16.0209871
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/397437950",
+      "properties": {
+        "@id": "way/397437950",
+        "amenity": "restaurant",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4233053,
+          16.0602693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/398915677",
+      "properties": {
+        "@id": "way/398915677",
+        "amenity": "restaurant",
+        "building": "yes",
+        "building:condition": "good",
+        "building:levels": "0",
+        "building:material": "brick",
+        "name": "Flamingo",
+        "roof:shape": "flat",
+        "source": "Field survey",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5033721,
+          16.0273926
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/399025676",
+      "properties": {
+        "@id": "way/399025676",
+        "access": "no",
+        "attraction": "boat_ride",
+        "foot": "yes",
+        "from": "Saint-Louis",
+        "name": "Tourist Cruise",
+        "operator": "Bou El Mohdad بو المقداد",
+        "to": "Podor",
+        "tourism": "attraction",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.7272785,
+          16.3599384
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/399026293",
+      "properties": {
+        "@id": "way/399026293",
+        "amenity": "restaurant",
+        "building": "yes",
+        "building:condition": "good",
+        "building:levels": "1",
+        "building:material": "brick",
+        "name": "Flamingo",
+        "roof:shape": "flat",
+        "source": "Field survey",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5033783,
+          16.0271086
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/399579149",
+      "properties": {
+        "@id": "way/399579149",
+        "amenity": "restaurant;café",
+        "building": "yes",
+        "building:condition": "good",
+        "building:levels": "1",
+        "building:material": "brick",
+        "name": "BAR RESTAURATION",
+        "roof:shape": "flat",
+        "source": "Field survey",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5045646,
+          16.0275509
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/504201689",
+      "properties": {
+        "@id": "node/504201689",
+        "amenity": "restaurant",
+        "cuisine": "regional",
+        "wifi": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5033734,
+          16.0271061
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/571484484",
+      "properties": {
+        "@id": "way/571484484",
+        "addr:city": "sanar",
+        "addr:street": "chemins du pavillon M vers bloc A",
+        "amenity": "restaurant",
+        "building": "yes",
+        "delivery": "yes",
+        "name": "khayraty",
+        "opening_hours": "24/7",
+        "opening_hours:kitchen": "Mo-Sa 08:00-18:00",
+        "payment:cash": "yes",
+        "reservation": "no",
+        "takeaway": "yes",
+        "wheelchair": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4239299,
+          16.0670472
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/587055501",
+      "properties": {
+        "@id": "way/587055501",
+        "addr:street": "Quai Henry Jay",
+        "amenity": "university",
+        "building": "yes",
+        "building:condition": "good",
+        "building:levels": "2",
+        "building:material": "brick",
+        "name": "musée CRDS ex IFAN",
+        "roof:shape": "flat",
+        "source": "Field survey",
+        "tourism": "museum",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5054071,
+          16.0188286
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/619851534",
+      "properties": {
+        "@id": "way/619851534",
+        "addr:city": "Saint Louis",
+        "addr:postcode": "NDT)!",
+        "addr:street": "RueNDT-01",
+        "amenity": "restaurant",
+        "building": "yes",
+        "building:condition": "average",
+        "building:levels": "1",
+        "building:material": "brick",
+        "name": "Dibitere Chez-Mamadou",
+        "roof:shape": "flat",
+        "source": "Field survey;aerial imagery",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5074946,
+          16.0229783
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/620592521",
+      "properties": {
+        "@id": "way/620592521",
+        "amenity": "restaurant;boutique",
+        "building": "residential",
+        "building:condition": "average",
+        "building:levels": "1",
+        "building:material": "brick",
+        "roof:shape": "flat",
+        "source": "Field survey",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5088681,
+          16.0222271
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/625100698",
+      "properties": {
+        "@id": "way/625100698",
+        "amenity": "cafe",
+        "building": "yes",
+        "building:condition": "average",
+        "building:levels": "0",
+        "building:material": "brick",
+        "roof:shape": "flat",
+        "source": "field survey",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5084409,
+          16.0409529
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/625101028",
+      "properties": {
+        "@id": "way/625101028",
+        "amenity": "restaurant",
+        "building": "yes",
+        "building:condition": "poor",
+        "building:levels": "0",
+        "building:material": "Metal",
+        "roof:shape": "hipped",
+        "source": "field survey",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5050751,
+          16.0319221
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/625278881",
+      "properties": {
+        "@id": "way/625278881",
+        "amenity": "cafe",
+        "building": "yes",
+        "building:condition": "good",
+        "building:levels": "0",
+        "building:material": "brick",
+        "roof:shape": "flat",
+        "source": "field survey",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5038502,
+          16.0310658
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/625281432",
+      "properties": {
+        "@id": "way/625281432",
+        "amenity": "cafe",
+        "building": "yes",
+        "building:condition": "good",
+        "building:levels": "0",
+        "building:material": "brick",
+        "roof:shape": "flat",
+        "source": "field survey",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5038645,
+          16.0307918
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/625564649",
+      "properties": {
+        "@id": "way/625564649",
+        "amenity": "restaurant",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5075813,
+          16.028135
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/671163378",
+      "properties": {
+        "@id": "way/671163378",
+        "amenity": "restaurant",
+        "building": "yes",
+        "building:condition": "good",
+        "building:levels": "0",
+        "building:material": "brick",
+        "roof:shape": "flat",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4852892,
+          16.0150598
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/859031328",
+      "properties": {
+        "@id": "way/859031328",
+        "addr:city": "Saint-Louis du Sénégal",
+        "addr:street": "Quai Henry Jay",
+        "amenity": "restaurant",
+        "bar": "yes",
+        "building": "yes",
+        "cuisine": "chicken;sandwich;burger;pizza",
+        "description": "Next to Hotel and has a pool next to the water where the canoes are.",
+        "diet:meat": "yes",
+        "diet:vegan": "yes",
+        "diet:vegetarian": "yes",
+        "name": "Flamingo Restaurant",
+        "opening_hours": "unknown",
+        "opening_hours:covid19": "restricted",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5042041,
+          16.0209791
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1066976789",
+      "properties": {
+        "@id": "way/1066976789",
+        "area": "yes",
+        "email": "contact@lasaintlouisienne.com",
+        "image": "https://photos.app.goo.gl/ZiMqraiQjxAdFf1U8",
+        "landuse": "commercial",
+        "phone": "+221 77 652 69 92",
+        "tourism": "hotel",
+        "website": "https://www.lasaintlouisienne.com/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5126249,
+          15.9753537
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1575104887",
+      "properties": {
+        "@id": "way/1575104887",
+        "amenity": "restaurant",
+        "building": "yes",
+        "layer": "1",
+        "name": "Restaurant 1",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4258872,
+          16.0656478
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1774189801",
+      "properties": {
+        "@id": "node/1774189801",
+        "amenity": "bar",
+        "name": "Dadjè"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5029196,
+          16.0359139
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1794698012",
+      "properties": {
+        "@id": "node/1794698012",
+        "internet_access": "wlan",
+        "name": "Hôtel Sindone",
+        "tourism": "hotel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5045045,
+          16.0211057
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1800098734",
+      "properties": {
+        "@id": "node/1800098734",
+        "amenity": "bar",
+        "name": "L'Embuscade"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.504379,
+          16.0272335
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2061733341",
+      "properties": {
+        "@id": "node/2061733341",
+        "name": "Residence Babaccar Waly Gueye",
+        "tourism": "guest_house"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5049641,
+          16.0245639
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2106461431",
+      "properties": {
+        "@id": "node/2106461431",
+        "amenity": "restaurant",
+        "name": "Otre Chose",
+        "project:eurosha_2012": "yes",
+        "source": "bing;survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4912934,
+          16.0212415
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2136243320",
+      "properties": {
+        "@id": "node/2136243320",
+        "name": "Auberge Chez Pierrot",
+        "source": "bing;survey",
+        "tourism": "hotel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4889584,
+          16.0213915
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2138249201",
+      "properties": {
+        "@id": "node/2138249201",
+        "amenity": "restaurant",
+        "internet_access": "no",
+        "name": "KEUR MAME RAWANE NGOM",
+        "phone": "+221 77 563 61 03",
+        "source": "bing;survey",
+        "source:date": "2013-02-01"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4910801,
+          16.0203205
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2140276749",
+      "properties": {
+        "@id": "node/2140276749",
+        "addr:street": "Rue Henry Guillarbert",
+        "name": "Aux Délices du Fleuve",
+        "tourism": "hotel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5038896,
+          16.0284649
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2140306278",
+      "properties": {
+        "@id": "node/2140306278",
+        "addr:city": "Saint-Louis",
+        "addr:street": "Rue Henry Guillabert",
+        "name": "Hotel Harmattan",
+        "tourism": "hotel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5046487,
+          16.0268549
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2140328343",
+      "properties": {
+        "@id": "node/2140328343",
+        "addr:street": "Rue Henry Guillabert",
+        "name": "Hotel du Palais",
+        "source:date": "2013-02-03",
+        "tourism": "hotel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5047209,
+          16.0270574
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2140378607",
+      "properties": {
+        "@id": "node/2140378607",
+        "addr:city": "Saint-Louis",
+        "addr:housenumber": "46",
+        "addr:street": "Rue Blanchot",
+        "name": "La Tour",
+        "tourism": "hotel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5039918,
+          16.0272184
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2140436798",
+      "properties": {
+        "@id": "node/2140436798",
+        "amenity": "restaurant",
+        "building": "yes",
+        "building:levels": "2",
+        "cuisine": "regional",
+        "internet_access": "no",
+        "name": "RESTO DE LA COUR",
+        "roof:shape": "flat",
+        "source": "Field survey",
+        "source:date": "2013-03-02"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5061775,
+          16.0240479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2140449316",
+      "properties": {
+        "@id": "node/2140449316",
+        "addr:housenumber": "207",
+        "amenity": "restaurant",
+        "cuisine": "regional",
+        "name": "La Crêperie"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5053486,
+          16.0231501
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2194178690",
+      "properties": {
+        "@id": "node/2194178690",
+        "amenity": "restaurant",
+        "name": "El Falah",
+        "operator": "Morrocan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5029838,
+          16.0375245
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2267361349",
+      "properties": {
+        "@id": "node/2267361349",
+        "name": "Musée de l'Aéropostale Jean Mermoz",
+        "tourism": "museum"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5039267,
+          16.0258483
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2267508210",
+      "properties": {
+        "@id": "node/2267508210",
+        "contact:phone": "+221339618837",
+        "name": "Auberge Le Pélican",
+        "tourism": "hotel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5097938,
+          15.9988946
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2267523257",
+      "properties": {
+        "@id": "node/2267523257",
+        "amenity": "restaurant",
+        "cuisine": "senegalese",
+        "internet_access": "no",
+        "name": "Chez Papys",
+        "smoking": "no",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5101156,
+          15.991737
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2267523263",
+      "properties": {
+        "@id": "node/2267523263",
+        "amenity": "restaurant",
+        "name": "La Courageuse",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5108929,
+          15.9920531
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2267523270",
+      "properties": {
+        "@id": "node/2267523270",
+        "amenity": "restaurant",
+        "cuisine": "senegalese",
+        "name": "Sunu Diwane",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5103993,
+          15.9917541
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2429393946",
+      "properties": {
+        "@id": "node/2429393946",
+        "name": "Chez Gilles",
+        "tourism": "guest_house"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5019621,
+          16.0369585
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2575234523",
+      "properties": {
+        "@id": "node/2575234523",
+        "amenity": "restaurant",
+        "name": "Restaurant de la Corniche"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4892163,
+          16.0261489
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2579917091",
+      "properties": {
+        "@id": "node/2579917091",
+        "amenity": "restaurant",
+        "cuisine": "regional",
+        "source": "bing,survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4893384,
+          16.0285383
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2702428658",
+      "properties": {
+        "@id": "node/2702428658",
+        "addr:postcode": "32000",
+        "name": "gite les grands hommes",
+        "source": "survey",
+        "tourism": "hostel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4710161,
+          16.0320666
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2878965201",
+      "properties": {
+        "@id": "node/2878965201",
+        "amenity": "restaurant",
+        "drive_in": "yes",
+        "internet_access:fee": "yes",
+        "name": "La Rosa",
+        "smoking": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.504753,
+          16.026716
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2895826360",
+      "properties": {
+        "@id": "node/2895826360",
+        "name": "Auberge Marie José",
+        "tourism": "hostel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4854557,
+          16.0236775
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3105770216",
+      "properties": {
+        "@id": "node/3105770216",
+        "amenity": "restaurant",
+        "name": "Saveur Saint Louisienne"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4988012,
+          16.0249553
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3376307402",
+      "properties": {
+        "@id": "node/3376307402",
+        "internet_access": "wlan",
+        "name": "Auberge de la Vallée",
+        "tourism": "hostel",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5041278,
+          16.0279135
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3376314396",
+      "properties": {
+        "@id": "node/3376314396",
+        "amenity": "restaurant",
+        "building": "yes",
+        "building:condition": "good",
+        "building:material": "brick",
+        "name": "Restaurant Téranga Ndar",
+        "phone": "772045693",
+        "roof:shape": "flat",
+        "source": "Field survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5039057,
+          16.0307631
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3376315494",
+      "properties": {
+        "@id": "node/3376315494",
+        "addr:city": "Saint-Louis",
+        "amenity": "restaurant",
+        "contact:phone": "+221 77 9616233",
+        "name": "Chez Dasso"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5037531,
+          16.0286076
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3376315694",
+      "properties": {
+        "@id": "node/3376315694",
+        "addr:street": "Rue Abdoulaye Seck",
+        "amenity": "bar",
+        "name": "L'Embuscade"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5043355,
+          16.0275546
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3376319993",
+      "properties": {
+        "@id": "node/3376319993",
+        "amenity": "restaurant",
+        "name": "Restaurant CHEHAMA",
+        "source": "Field survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5039469,
+          16.0263497
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3376319994",
+      "properties": {
+        "@id": "node/3376319994",
+        "addr:city": "Saint-Louis",
+        "addr:housenumber": "159",
+        "addr:postcode": "46024",
+        "addr:street": "Rue Blaise Diagne",
+        "alt_name": "Hôtel La Résidence",
+        "contact:email": "hotresid@orange.sn",
+        "contact:phone": "+221339611260",
+        "name": "La Résidence",
+        "tourism": "hotel",
+        "website": "https://www.hoteldelaresidence.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5040955,
+          16.0275747
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3376320293",
+      "properties": {
+        "@id": "node/3376320293",
+        "contact:phone": "+221 775227304",
+        "name": "Le Nabab",
+        "tourism": "hostel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5050211,
+          16.034544
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3376320793",
+      "properties": {
+        "@id": "node/3376320793",
+        "addr:city": "Saint-Louis",
+        "amenity": "restaurant",
+        "name": "La Linguére"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5041161,
+          16.0279957
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3376326472",
+      "properties": {
+        "@id": "node/3376326472",
+        "addr:city": "Saint-Louis",
+        "amenity": "restaurant",
+        "name": "Bou El Mogdad"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5034513,
+          16.0284002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3376326476",
+      "properties": {
+        "@id": "node/3376326476",
+        "addr:postcode": "32001",
+        "name": "Maison Rose",
+        "tourism": "hotel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5038976,
+          16.0279661
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3376326478",
+      "properties": {
+        "@id": "node/3376326478",
+        "amenity": "restaurant",
+        "name": "Patisserie Darou Salam"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5042569,
+          16.0262331
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3376326480",
+      "properties": {
+        "@id": "node/3376326480",
+        "addr:city": "Saint-Louis",
+        "amenity": "restaurant",
+        "name": "Traiteur"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.504117,
+          16.0281158
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3376335995",
+      "properties": {
+        "@id": "node/3376335995",
+        "name": "Hotél Pointe du Sud",
+        "phone": "339615878",
+        "tourism": "hotel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5063154,
+          16.0189951
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3376350193",
+      "properties": {
+        "@id": "node/3376350193",
+        "addr:city": "Saint-Louis du Sénégal",
+        "amenity": "bar",
+        "internet_access": "wlan",
+        "name": "Ponton Hotel Sindoné"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5042616,
+          16.0209834
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3376350593",
+      "properties": {
+        "@id": "node/3376350593",
+        "name": "O Sésame",
+        "phone": "339610856",
+        "tourism": "guest_house"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.503942,
+          16.0234434
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3376350893",
+      "properties": {
+        "@id": "node/3376350893",
+        "amenity": "restaurant",
+        "building": "yes",
+        "contact:fax": "773144764",
+        "name": "Chez Katy",
+        "shop": "clothes",
+        "source": "Field survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5054502,
+          16.0218739
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3467391759",
+      "properties": {
+        "@id": "node/3467391759",
+        "addr:city": "Saint Louis",
+        "addr:street": "Quai Masseck Ndiaye",
+        "contact:email": "sunukeursl@gmail.com",
+        "contact:phone": "+221 33 961 88 00",
+        "contact:website": "http://sunu-keur.com/",
+        "name": "Sunu Keur",
+        "tourism": "hostel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5058225,
+          16.0305786
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3467396564",
+      "properties": {
+        "@id": "node/3467396564",
+        "addr:city": "Saint Louis",
+        "addr:street": "Rue Abdoulaye Seck Marie Parsine",
+        "amenity": "restaurant",
+        "name": "Restaurant Galaxie",
+        "note": "Restaurant sénégalais qui reste une valeur sûre. Qualité et quantité correcte. Bonne adresse.",
+        "phone": "+221 33 961 24 38"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5042906,
+          16.0287483
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3666762482",
+      "properties": {
+        "@id": "node/3666762482",
+        "amenity": "restaurant",
+        "name": "Le Rogniat Nord"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5050762,
+          16.0262091
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4016561901",
+      "properties": {
+        "@id": "node/4016561901",
+        "amenity": "restaurant",
+        "cuisine": "local",
+        "name": "La Résidence"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5041023,
+          16.0274988
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4513903790",
+      "properties": {
+        "@id": "node/4513903790",
+        "name": "Cafe des Arts",
+        "name:fr": "Cafe des Arts",
+        "tourism": "hotel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5054661,
+          16.0347655
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4582033007",
+      "properties": {
+        "@id": "node/4582033007",
+        "addr:street": "cité SAED",
+        "amenity": "restaurant",
+        "name": "La Table de la Cité",
+        "name:fr": "La Table de la Cité"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.433583,
+          16.0484165
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4584421299",
+      "properties": {
+        "@id": "node/4584421299",
+        "addr:street": "allées",
+        "name": "Maison de l'Université",
+        "name:fr": "Maison de l'Université",
+        "tourism": "guest_house"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4181826,
+          16.0688405
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4584422096",
+      "properties": {
+        "@id": "node/4584422096",
+        "addr:street": "Route du Cimitière",
+        "amenity": "cafe",
+        "cuisine": "fish;african;sandwich;hot_dog;grill;friture;local;coffee_shop;pasta;bagel;chicken;fish_and_chips;barbecue",
+        "name": "Auto Restau",
+        "name:fr": "Auto Restau",
+        "operator": "Madior Ndiaye"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4890759,
+          16.0266625
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4687256989",
+      "properties": {
+        "@id": "node/4687256989",
+        "amenity": "restaurant",
+        "name": "Keur Astou",
+        "name:fr": "Keur Astou"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4887742,
+          16.0251117
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4799290022",
+      "properties": {
+        "@id": "node/4799290022",
+        "name": "Maison d'Hôtes Chez Titi",
+        "tourism": "hotel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5055599,
+          16.0323051
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4803361721",
+      "properties": {
+        "@id": "node/4803361721",
+        "amenity": "cafe",
+        "name": "Ndar Ndar Musique & Cafe",
+        "name:fr": "Ndar Ndar Musique & Cafe"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5041683,
+          16.0272458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4807228221",
+      "properties": {
+        "@id": "node/4807228221",
+        "amenity": "restaurant",
+        "name": "Creperie Saint Louisienne",
+        "name:fr": "Creperie Saint Louisienne"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5046477,
+          16.0276632
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4899820523",
+      "properties": {
+        "@id": "node/4899820523",
+        "name": "Ranch de Bango",
+        "name:fr": "Ranch de Bango",
+        "phone": "00221 33961 18 91",
+        "tourism": "hotel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4412968,
+          16.0723124
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4906392622",
+      "properties": {
+        "@id": "node/4906392622",
+        "amenity": "bar",
+        "internet_access": "wlan",
+        "name": "La belle étoile \" chez Agnes\"",
+        "opening_hours": "Mo-Su 18:00-02:00",
+        "phone": "+221 33 961 72 73"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4901003,
+          16.0236935
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4937236027",
+      "properties": {
+        "@id": "node/4937236027",
+        "building": "yes",
+        "building:condition": "average",
+        "building:levels": "1",
+        "building:material": "brick",
+        "name": "Titi",
+        "roof:shape": "skillion",
+        "source": "Field survey",
+        "tourism": "hostel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5055642,
+          16.0322889
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5371229625",
+      "properties": {
+        "@id": "node/5371229625",
+        "addr:street": "Rue Insa Coulibaly",
+        "amenity": "restaurant",
+        "name": "Restaurant Galaxie",
+        "phone": "+221339612468"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.490382,
+          16.0238194
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5508915724",
+      "properties": {
+        "@id": "node/5508915724",
+        "amenity": "cafe",
+        "name": "Mouquets"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5046544,
+          16.0279751
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5512339721",
+      "properties": {
+        "@id": "node/5512339721",
+        "amenity": "community_centre",
+        "building": "yes",
+        "building:condition": "good",
+        "building:levels": "2",
+        "building:material": "brick",
+        "name": "Centre Culturel Le Chateau",
+        "roof:shape": "hipped",
+        "source": "field survey",
+        "tourism": "attraction"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5077773,
+          16.0300798
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5520651824",
+      "properties": {
+        "@id": "node/5520651824",
+        "name": "Auberge Chez Fa",
+        "tourism": "hostel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4856261,
+          16.0246741
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5559289323",
+      "properties": {
+        "@id": "node/5559289323",
+        "name": "Résidence Boubacar Et Madeleine",
+        "tourism": "guest_house"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4924325,
+          16.0268388
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5838134464",
+      "properties": {
+        "@id": "node/5838134464",
+        "amenity": "bar",
+        "description": "restaurant bar",
+        "name": "hotel oasis"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.512765,
+          15.9824916
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5930173363",
+      "properties": {
+        "@id": "node/5930173363",
+        "name": "Hôtel Sindone",
+        "tourism": "hotel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5043322,
+          16.0216573
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6003261819",
+      "properties": {
+        "@id": "node/6003261819",
+        "name": "Hôtel Mermoz",
+        "phone": "+221 33 961 36 68",
+        "tourism": "hotel",
+        "website": "https://hotelmermoz.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5101355,
+          15.9937341
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6007716463",
+      "properties": {
+        "@id": "node/6007716463",
+        "amenity": "restaurant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5070101,
+          16.0433825
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6032734756",
+      "properties": {
+        "@id": "node/6032734756",
+        "name": "Auberge lydia",
+        "tourism": "hostel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5095021,
+          16.0053441
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6032734759",
+      "properties": {
+        "@id": "node/6032734759",
+        "name": "Hôtel Oasis Fishing",
+        "operator": "Patrick Chartrain",
+        "tourism": "hotel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5113367,
+          15.9884034
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6041441397",
+      "properties": {
+        "@id": "node/6041441397",
+        "name": "Keur Dada",
+        "tourism": "hostel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5023272,
+          16.0366907
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6041441398",
+      "properties": {
+        "@id": "node/6041441398",
+        "amenity": "restaurant",
+        "name": "Keur Dada"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5022373,
+          16.0363814
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6061605049",
+      "properties": {
+        "@id": "node/6061605049",
+        "amenity": "bar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4574885,
+          16.0386462
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6061605051",
+      "properties": {
+        "@id": "node/6061605051",
+        "amenity": "restaurant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4581804,
+          16.0404514
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6061605056",
+      "properties": {
+        "@id": "node/6061605056",
+        "amenity": "bar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4551092,
+          16.047842
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6061605061",
+      "properties": {
+        "@id": "node/6061605061",
+        "amenity": "cafe"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4564217,
+          16.0507218
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6061605062",
+      "properties": {
+        "@id": "node/6061605062",
+        "amenity": "restaurant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4563545,
+          16.0507406
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6067037985",
+      "properties": {
+        "@id": "node/6067037985",
+        "name": "Ndar Ndar",
+        "tourism": "hotel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5044374,
+          16.0279604
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6246999185",
+      "properties": {
+        "@id": "node/6246999185",
+        "amenity": "restaurant",
+        "name": "Le Reveil"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5045295,
+          16.0275389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6281130283",
+      "properties": {
+        "@id": "node/6281130283",
+        "amenity": "restaurant",
+        "building": "yes",
+        "building:condition": "good",
+        "building:levels": "0",
+        "building:material": "concrete",
+        "fixme": "bati_existant",
+        "roof:shape": "flat",
+        "zone": "Darou_026"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.489065,
+          16.0268533
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6281130284",
+      "properties": {
+        "@id": "node/6281130284",
+        "amenity": "restaurant",
+        "building": "yes",
+        "building:condition": "good",
+        "building:levels": "0",
+        "building:material": "brick",
+        "fixme": "bati_existant",
+        "roof:shape": "flat",
+        "zone": "Darou_026"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4885616,
+          16.0271912
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6281147685",
+      "properties": {
+        "@id": "node/6281147685",
+        "amenity": "restaurant",
+        "building": "yes",
+        "building:condition": "good",
+        "building:levels": "0",
+        "building:material": "brick",
+        "fixme": "bati_existant",
+        "roof:shape": "flat",
+        "zone": "Darou_026"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.48875,
+          16.027065
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6281641552",
+      "properties": {
+        "@id": "node/6281641552",
+        "amenity": "restaurant",
+        "building": "yes",
+        "building:condition": "good",
+        "building:levels": "0",
+        "building:material": "concrete",
+        "fixme": "bati_existant",
+        "roof:shape": "flat",
+        "zone": "Diamaguène_024"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4910333,
+          16.0203467
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6284809273",
+      "properties": {
+        "@id": "node/6284809273",
+        "amenity": "restaurant",
+        "building": "commercial",
+        "building:condition": "good",
+        "building:levels": "0",
+        "building:material": "brick",
+        "fixme": "bati_a_corriger",
+        "roof:shape": "flat",
+        "zone": "Diamaguène_039"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4917385,
+          16.0221055
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6288514288",
+      "properties": {
+        "@id": "node/6288514288",
+        "amenity": "restaurant",
+        "building": "yes",
+        "building:condition": "good",
+        "building:levels": "0",
+        "building:material": "brick",
+        "fixme": "bati_existant",
+        "roof:shape": "flat",
+        "zone": "Balacoss_014"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4903806,
+          16.0261536
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6290249437",
+      "properties": {
+        "@id": "node/6290249437",
+        "amenity": "restaurant",
+        "building": "commercial",
+        "building:condition": "good",
+        "building:levels": "0",
+        "building:material": "brick",
+        "fixme": "bati_a_numeriser",
+        "roof:shape": "flat",
+        "zone": "Ndiolofène nord_093"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4906536,
+          16.0236655
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6297478485",
+      "properties": {
+        "@id": "node/6297478485",
+        "amenity": "restaurant",
+        "name": "Awa Cheikh"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4274078,
+          16.0632498
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6389273885",
+      "properties": {
+        "@id": "node/6389273885",
+        "addr:street": "Route de Rosso",
+        "amenity": "restaurant",
+        "cuisine": "steak_house",
+        "name": "Dibiterie Sante Yalla",
+        "phone": "776706766"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4410015,
+          16.0420794
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6430722486",
+      "properties": {
+        "@id": "node/6430722486",
+        "amenity": "restaurant",
+        "name": "Pointe Norde"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5028835,
+          16.0381659
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7042253488",
+      "properties": {
+        "@id": "node/7042253488",
+        "name": "Chez Marie (Airbnb)",
+        "phone": "+221776431717",
+        "tourism": "hotel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4925978,
+          16.0269
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7139335439",
+      "properties": {
+        "@id": "node/7139335439",
+        "name": "Musée de la Photographie",
+        "tourism": "museum"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5052765,
+          16.0238866
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7209087487",
+      "properties": {
+        "@id": "node/7209087487",
+        "name": "Siki",
+        "tourism": "hotel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5034888,
+          16.0281616
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8077671021",
+      "properties": {
+        "@id": "node/8077671021",
+        "name": "Auberge aéroport de Bango",
+        "tourism": "hostel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4557959,
+          16.052053
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8223947583",
+      "properties": {
+        "@id": "node/8223947583",
+        "amenity": "restaurant",
+        "description": "restaurant fast food",
+        "name": "Chez Naël",
+        "phone": "33 961 77 78"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4802097,
+          16.0263706
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9683645317",
+      "properties": {
+        "@id": "node/9683645317",
+        "name": "Filys Hotel",
+        "tourism": "hotel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5038036,
+          16.0240723
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9688167218",
+      "properties": {
+        "@id": "node/9688167218",
+        "name": "Port de pêche",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.506721,
+          16.0260324
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10300291777",
+      "properties": {
+        "@id": "node/10300291777",
+        "amenity": "restaurant",
+        "name": "Le Saharaoui"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5044602,
+          16.0265171
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11199711638",
+      "properties": {
+        "@id": "node/11199711638",
+        "addr:street": "boutique menthe fraîche",
+        "name": "Keur Ami Thiam",
+        "tourism": "guest_house"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4943353,
+          16.0039027
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11373223269",
+      "properties": {
+        "@id": "node/11373223269",
+        "name": "Logement Airbnb",
+        "tourism": "apartment"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4967725,
+          16.0159746
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11917883656",
+      "properties": {
+        "@id": "node/11917883656",
+        "amenity": "restaurant",
+        "cuisine": "african;international;ice_cream;italian",
+        "name": "La Brioche Dorée"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4894875,
+          16.0248204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12469543753",
+      "properties": {
+        "@id": "node/12469543753",
+        "amenity": "restaurant",
+        "cuisine": "vietnamese",
+        "name": "Au délice d'Hanoï"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5037806,
+          16.0265617
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12496755303",
+      "properties": {
+        "@id": "node/12496755303",
+        "amenity": "restaurant",
+        "name": "Siki Restaurant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5034728,
+          16.0282259
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13706848501",
+      "properties": {
+        "@id": "node/13706848501",
+        "name": "Hotel Le Petit Riad",
+        "tourism": "hotel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5037831,
+          16.0384073
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14044740201",
+      "properties": {
+        "@id": "node/14044740201",
+        "addr:street": "Rue Blaise Diagne",
+        "amenity": "cafe",
+        "check_date": "2026-07-23",
+        "name": "Farmer's Coffee"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.503709,
+          16.0301892
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14354695366",
+      "properties": {
+        "@id": "node/14354695366",
+        "name": "résidence étudiante",
+        "tourism": "hostel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4537231,
+          16.047494
+        ]
+      }
+    }
+  ]
+}
