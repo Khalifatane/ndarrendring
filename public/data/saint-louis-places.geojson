@@ -2,7 +2,7 @@
   "type": "FeatureCollection",
   "generator": "overpass-turbo",
   "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
-  "timestamp": "2026-12-08T14:02:50Z",
+  "timestamp": "2026-12-08T14:20:06Z",
   "features": [
     {
       "type": "Feature",
@@ -105,28 +105,6 @@
         "coordinates": [
           -16.5011355,
           16.0257716
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "way/195134948",
-      "properties": {
-        "@id": "way/195134948",
-        "amenity": "office;habitation;internet_cafe",
-        "building": "yes",
-        "building:condition": "good",
-        "building:levels": "1",
-        "building:material": "brick",
-        "roof:shape": "flat",
-        "source": "Field survey",
-        "@geometry": "center"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -16.5044064,
-          16.0286687
         ]
       }
     },
@@ -377,50 +355,6 @@
     },
     {
       "type": "Feature",
-      "id": "way/203310346",
-      "properties": {
-        "@id": "way/203310346",
-        "amenity": "restaurant",
-        "building": "yes",
-        "building:condition": "good",
-        "building:material": "brick",
-        "roof:shape": "flat",
-        "source": "bing",
-        "@geometry": "center"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -16.425754,
-          16.0657114
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "way/203537561",
-      "properties": {
-        "@id": "way/203537561",
-        "amenity": "restaurant",
-        "building": "yes",
-        "building:condition": "good",
-        "building:levels": "0",
-        "building:material": "brick",
-        "roof:shape": "gabled",
-        "source": "Field survey",
-        "tourism": "hotel",
-        "@geometry": "center"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -16.5036325,
-          16.0263355
-        ]
-      }
-    },
-    {
-      "type": "Feature",
       "id": "way/203537755",
       "properties": {
         "@id": "way/203537755",
@@ -464,50 +398,6 @@
         "coordinates": [
           -16.5036259,
           16.0264394
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "way/203567826",
-      "properties": {
-        "@id": "way/203567826",
-        "amenity": "cafe",
-        "building": "yes",
-        "building:condition": "good",
-        "building:levels": "1",
-        "building:material": "brick",
-        "roof:shape": "gabled",
-        "source": "Field survey",
-        "@geometry": "center"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -16.5054559,
-          16.0346903
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "way/203569416",
-      "properties": {
-        "@id": "way/203569416",
-        "building": "yes",
-        "building:condition": "average",
-        "building:levels": "1",
-        "building:material": "brick",
-        "roof:shape": "flat",
-        "source": "Field survey",
-        "tourism": "hostel",
-        "@geometry": "center"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -16.5039792,
-          16.0322887
         ]
       }
     },
@@ -557,49 +447,6 @@
         "coordinates": [
           -16.5037046,
           16.02982
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "way/209442007",
-      "properties": {
-        "@id": "way/209442007",
-        "amenity": "restaurant",
-        "building": "yes",
-        "building:condition": "average",
-        "building:levels": "0",
-        "building:material": "brick",
-        "roof:shape": "flat",
-        "source": "Field survey",
-        "@geometry": "center"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -16.5081182,
-          16.0437365
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "way/214864403",
-      "properties": {
-        "@id": "way/214864403",
-        "amenity": "restaurant;cafe",
-        "building": "yes",
-        "building:condition": "average",
-        "building:levels": "0",
-        "building:material": "stone",
-        "source": "bing",
-        "@geometry": "center"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -16.4861324,
-          15.998863
         ]
       }
     },
@@ -691,24 +538,6 @@
     },
     {
       "type": "Feature",
-      "id": "way/357620040",
-      "properties": {
-        "@id": "way/357620040",
-        "barrier": "fence",
-        "landuse": "commercial",
-        "tourism": "hotel",
-        "@geometry": "center"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -16.5119065,
-          15.9866385
-        ]
-      }
-    },
-    {
-      "type": "Feature",
       "id": "way/357629132",
       "properties": {
         "@id": "way/357629132",
@@ -723,23 +552,6 @@
         "coordinates": [
           -16.5128373,
           15.9782441
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "way/357632299",
-      "properties": {
-        "@id": "way/357632299",
-        "landuse": "commercial",
-        "tourism": "hotel",
-        "@geometry": "center"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -16.5126315,
-          15.9818984
         ]
       }
     },
@@ -763,23 +575,6 @@
         "coordinates": [
           -16.5042334,
           16.0209871
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "way/397437950",
-      "properties": {
-        "@id": "way/397437950",
-        "amenity": "restaurant",
-        "building": "yes",
-        "@geometry": "center"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -16.4233053,
-          16.0602693
         ]
       }
     },
@@ -877,23 +672,6 @@
     },
     {
       "type": "Feature",
-      "id": "node/504201689",
-      "properties": {
-        "@id": "node/504201689",
-        "amenity": "restaurant",
-        "cuisine": "regional",
-        "wifi": "no"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -16.5033734,
-          16.0271061
-        ]
-      }
-    },
-    {
-      "type": "Feature",
       "id": "way/571484484",
       "properties": {
         "@id": "way/571484484",
@@ -972,154 +750,6 @@
     },
     {
       "type": "Feature",
-      "id": "way/620592521",
-      "properties": {
-        "@id": "way/620592521",
-        "amenity": "restaurant;boutique",
-        "building": "residential",
-        "building:condition": "average",
-        "building:levels": "1",
-        "building:material": "brick",
-        "roof:shape": "flat",
-        "source": "Field survey",
-        "@geometry": "center"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -16.5088681,
-          16.0222271
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "way/625100698",
-      "properties": {
-        "@id": "way/625100698",
-        "amenity": "cafe",
-        "building": "yes",
-        "building:condition": "average",
-        "building:levels": "0",
-        "building:material": "brick",
-        "roof:shape": "flat",
-        "source": "field survey",
-        "@geometry": "center"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -16.5084409,
-          16.0409529
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "way/625101028",
-      "properties": {
-        "@id": "way/625101028",
-        "amenity": "restaurant",
-        "building": "yes",
-        "building:condition": "poor",
-        "building:levels": "0",
-        "building:material": "Metal",
-        "roof:shape": "hipped",
-        "source": "field survey",
-        "@geometry": "center"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -16.5050751,
-          16.0319221
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "way/625278881",
-      "properties": {
-        "@id": "way/625278881",
-        "amenity": "cafe",
-        "building": "yes",
-        "building:condition": "good",
-        "building:levels": "0",
-        "building:material": "brick",
-        "roof:shape": "flat",
-        "source": "field survey",
-        "@geometry": "center"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -16.5038502,
-          16.0310658
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "way/625281432",
-      "properties": {
-        "@id": "way/625281432",
-        "amenity": "cafe",
-        "building": "yes",
-        "building:condition": "good",
-        "building:levels": "0",
-        "building:material": "brick",
-        "roof:shape": "flat",
-        "source": "field survey",
-        "@geometry": "center"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -16.5038645,
-          16.0307918
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "way/625564649",
-      "properties": {
-        "@id": "way/625564649",
-        "amenity": "restaurant",
-        "building": "yes",
-        "@geometry": "center"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -16.5075813,
-          16.028135
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "way/671163378",
-      "properties": {
-        "@id": "way/671163378",
-        "amenity": "restaurant",
-        "building": "yes",
-        "building:condition": "good",
-        "building:levels": "0",
-        "building:material": "brick",
-        "roof:shape": "flat",
-        "@geometry": "center"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -16.4852892,
-          16.0150598
-        ]
-      }
-    },
-    {
-      "type": "Feature",
       "id": "way/859031328",
       "properties": {
         "@id": "way/859031328",
@@ -1143,28 +773,6 @@
         "coordinates": [
           -16.5042041,
           16.0209791
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "way/1066976789",
-      "properties": {
-        "@id": "way/1066976789",
-        "area": "yes",
-        "email": "contact@lasaintlouisienne.com",
-        "image": "https://photos.app.goo.gl/ZiMqraiQjxAdFf1U8",
-        "landuse": "commercial",
-        "phone": "+221 77 652 69 92",
-        "tourism": "hotel",
-        "website": "https://www.lasaintlouisienne.com/",
-        "@geometry": "center"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -16.5126249,
-          15.9753537
         ]
       }
     },
@@ -1554,23 +1162,6 @@
         "coordinates": [
           -16.4892163,
           16.0261489
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "node/2579917091",
-      "properties": {
-        "@id": "node/2579917091",
-        "amenity": "restaurant",
-        "cuisine": "regional",
-        "source": "bing,survey"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -16.4893384,
-          16.0285383
         ]
       }
     },
@@ -2347,21 +1938,6 @@
     },
     {
       "type": "Feature",
-      "id": "node/6007716463",
-      "properties": {
-        "@id": "node/6007716463",
-        "amenity": "restaurant"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -16.5070101,
-          16.0433825
-        ]
-      }
-    },
-    {
-      "type": "Feature",
       "id": "node/6032734756",
       "properties": {
         "@id": "node/6032734756",
@@ -2427,81 +2003,6 @@
     },
     {
       "type": "Feature",
-      "id": "node/6061605049",
-      "properties": {
-        "@id": "node/6061605049",
-        "amenity": "bar"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -16.4574885,
-          16.0386462
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "node/6061605051",
-      "properties": {
-        "@id": "node/6061605051",
-        "amenity": "restaurant"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -16.4581804,
-          16.0404514
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "node/6061605056",
-      "properties": {
-        "@id": "node/6061605056",
-        "amenity": "bar"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -16.4551092,
-          16.047842
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "node/6061605061",
-      "properties": {
-        "@id": "node/6061605061",
-        "amenity": "cafe"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -16.4564217,
-          16.0507218
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "node/6061605062",
-      "properties": {
-        "@id": "node/6061605062",
-        "amenity": "restaurant"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -16.4563545,
-          16.0507406
-        ]
-      }
-    },
-    {
-      "type": "Feature",
       "id": "node/6067037985",
       "properties": {
         "@id": "node/6067037985",
@@ -2529,160 +2030,6 @@
         "coordinates": [
           -16.5045295,
           16.0275389
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "node/6281130283",
-      "properties": {
-        "@id": "node/6281130283",
-        "amenity": "restaurant",
-        "building": "yes",
-        "building:condition": "good",
-        "building:levels": "0",
-        "building:material": "concrete",
-        "fixme": "bati_existant",
-        "roof:shape": "flat",
-        "zone": "Darou_026"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -16.489065,
-          16.0268533
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "node/6281130284",
-      "properties": {
-        "@id": "node/6281130284",
-        "amenity": "restaurant",
-        "building": "yes",
-        "building:condition": "good",
-        "building:levels": "0",
-        "building:material": "brick",
-        "fixme": "bati_existant",
-        "roof:shape": "flat",
-        "zone": "Darou_026"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -16.4885616,
-          16.0271912
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "node/6281147685",
-      "properties": {
-        "@id": "node/6281147685",
-        "amenity": "restaurant",
-        "building": "yes",
-        "building:condition": "good",
-        "building:levels": "0",
-        "building:material": "brick",
-        "fixme": "bati_existant",
-        "roof:shape": "flat",
-        "zone": "Darou_026"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -16.48875,
-          16.027065
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "node/6281641552",
-      "properties": {
-        "@id": "node/6281641552",
-        "amenity": "restaurant",
-        "building": "yes",
-        "building:condition": "good",
-        "building:levels": "0",
-        "building:material": "concrete",
-        "fixme": "bati_existant",
-        "roof:shape": "flat",
-        "zone": "Diamaguène_024"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -16.4910333,
-          16.0203467
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "node/6284809273",
-      "properties": {
-        "@id": "node/6284809273",
-        "amenity": "restaurant",
-        "building": "commercial",
-        "building:condition": "good",
-        "building:levels": "0",
-        "building:material": "brick",
-        "fixme": "bati_a_corriger",
-        "roof:shape": "flat",
-        "zone": "Diamaguène_039"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -16.4917385,
-          16.0221055
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "node/6288514288",
-      "properties": {
-        "@id": "node/6288514288",
-        "amenity": "restaurant",
-        "building": "yes",
-        "building:condition": "good",
-        "building:levels": "0",
-        "building:material": "brick",
-        "fixme": "bati_existant",
-        "roof:shape": "flat",
-        "zone": "Balacoss_014"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -16.4903806,
-          16.0261536
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "node/6290249437",
-      "properties": {
-        "@id": "node/6290249437",
-        "amenity": "restaurant",
-        "building": "commercial",
-        "building:condition": "good",
-        "building:levels": "0",
-        "building:material": "brick",
-        "fixme": "bati_a_numeriser",
-        "roof:shape": "flat",
-        "zone": "Ndiolofène nord_093"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -16.4906536,
-          16.0236655
         ]
       }
     },
